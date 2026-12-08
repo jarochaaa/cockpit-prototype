@@ -1,0 +1,31 @@
+404.html
+  s_5aa85af76a47b0::t_f9bf6c68eaa349 1-18
+assets/index-Bqw4zjtG.js
+  s_5aa85af76a47b0::t_a61b0d5b4af2ee 1-224
+assets/index-Cgc-jQ60.css
+  s_5aa85af76a47b0::t_ab487d5e534392 1
+assets/talabat-logo-_izTN0di.svg
+  s_5aa85af76a47b0::t_711035ec1a31da 1
+favicon.svg
+  s_5aa85af76a47b0::t_f7607a0fc006cb 1
+icons.svg
+  s_5aa85af76a47b0::t_fc5094ecd5c34a 1-24
+index.html
+  s_5aa85af76a47b0::t_0a89ac8359b237 1-18
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.6",
+  "base_commit_sha": "56a3603793ccd0f2280b7cc9766f6948e67c37f4",
+  "prompts": {},
+  "sessions": {
+    "s_5aa85af76a47b0": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "e22952d0-3d5d-435d-a457-9d9b70fe22ab",
+        "model": "claude-sonnet-5-5"
+      },
+      "human_author": "Javier Arocha <arocha.grafico@gmail.com>"
+    }
+  }
+}
